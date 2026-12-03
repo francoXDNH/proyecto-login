@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Página de inicio</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Bienvenido</h1>
+    <h2 id="bienvenida"></h2>
+    <p>Has iniciado sesión correctamente.</p>
+    <button id="cerrarSesion" type="button">Cerrar sesión</button>
+  </div>
+
+  <div class="contenedor contenedor-amplio">
+    <h2>Registro de Vehículos y Despachos</h2>
+
+    <form id="formRegistroDatos" class="grid-form">
+      <div class="campo">
+        <label for="placa">Placa</label>
+        <input type="text" id="placa" name="placa" placeholder="Ej: ABC123">
+      </div>
+
+      <div class="campo">
+        <label for="marca">Marca</label>
+        <input type="text" id="marca" name="marca" placeholder="Ej: Chevrolet">
+      </div>
+
+      <div class="campo">
+        <label for="modelo">Modelo</label>
+        <input type="text" id="modelo" name="modelo" placeholder="Ej: NHR">
+      </div>
+
+      <div class="campo">
+        <label for="anio">Año</label>
+        <input type="number" id="anio" name="anio" placeholder="Ej: 2024">
+      </div>
+
+      <div class="campo">
+        <label for="color">Color</label>
+        <input type="text" id="color" name="color" placeholder="Ej: Blanco">
+      </div>
+
+      <div class="campo">
+        <label for="conductor">Conductor</label>
+        <input type="text" id="conductor" name="conductor" placeholder="Nombre del conductor">
+      </div>
+
+      <div class="campo">
+        <label for="documento">Documento</label>
+        <input type="text" id="documento" name="documento" placeholder="Número de identificación">
+      </div>
+
+      <div class="campo">
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 3001234567">
+      </div>
+
+      <div class="campo">
+        <label for="origen">Ciudad de origen</label>
+        <input type="text" id="origen" name="origen" placeholder="Ej: Medellín">
+      </div>
+
+      <div class="campo">
+        <label for="destino">Ciudad de destino</label>
+        <input type="text" id="destino" name="destino" placeholder="Ej: Bogotá">
+      </div>
+
+      <div class="campo">
+        <label for="fechaSalida">Fecha de salida</label>
+        <input type="date" id="fechaSalida" name="fechaSalida">
+      </div>
+
+      <div class="campo">
+        <label for="horaSalida">Hora de salida</label>
+        <input type="time" id="horaSalida" name="horaSalida">
+      </div>
+
+      <div class="campo">
+        <label for="tipoCarga">Tipo de carga</label>
+        <input type="text" id="tipoCarga" name="tipoCarga" placeholder="Ej: Alimentos">
+      </div>
+
+      <div class="campo">
+        <label for="pesoKg">Peso (kg)</label>
+        <input type="number" id="pesoKg" name="pesoKg" placeholder="Ej: 1500">
+      </div>
+
+      <div class="campo campo-completo">
+        <label for="observaciones">Observaciones</label>
+        <input type="text" id="observaciones" name="observaciones" placeholder="Notas adicionales del despacho">
+      </div>
+
+      <div class="campo-completo">
+        <button type="submit">Guardar registro</button>
+        <small id="mensajeError"></small>
+      </div>
+    </form>
+
+    <h3>Registros guardados</h3>
+    <div id="listaRegistros" class="lista-registros"></div>
+  </div>
+
+  <script src="js/inicio.js"></script>
+</body>
+</html>
